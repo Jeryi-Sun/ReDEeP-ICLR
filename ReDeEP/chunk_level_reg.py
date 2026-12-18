@@ -222,7 +222,7 @@ if __name__ == "__main__":
 
     df, ext_map_dict, para_map_dict = construct_dataframe(data_path, number)
 
-    auc_external_similarity, _, auc_parameter_knowledge_difference, _ = calculate_auc_pcc(df.iloc[:, :int(df.shape[1] * 0.5)], ext_map_dict, para_map_dict, number)
+    auc_external_similarity, _, auc_parameter_knowledge_difference, _ = calculate_auc_pcc(df, ext_map_dict, para_map_dict, number)
 
     if args.model_name == "llama2-7b":
         if args.dataset == "ragtruth":
